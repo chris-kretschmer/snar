@@ -14,7 +14,7 @@
     "node": "^20.19 || >=22.12"
   },
   "dependencies": {
-    "better-sqlite3": "^13.0",
+    "better-sqlite3": "^13.2",
     "compression": "^1.8.2",
     "express": "^4.22.3",
     "openid-client": "^6.8.8",
